@@ -1,0 +1,13 @@
+{
+  "name": "lex-uz-parser",
+  "version": "1.0.0",
+  "description": "Парсер законов с сайта lex.uz",
+  "main": "parser.js",
+  "scripts": {
+    "start": "node parser.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
